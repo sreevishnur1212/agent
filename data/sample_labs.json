@@ -1,0 +1,29 @@
+[
+  {
+    "test_name": "White Blood Cell Count",
+    "value": 14.2,
+    "units": "10^9/L",
+    "reference_range": {
+      "low": 4.5,
+      "high": 11.0
+    }
+  },
+  {
+    "test_name": "Hemoglobin",
+    "value": 13.5,
+    "units": "g/dL",
+    "reference_range": {
+      "low": 12.0,
+      "high": 15.5
+    }
+  },
+  {
+    "test_name": "C-Reactive Protein (CRP)",
+    "value": 35.0,
+    "units": "mg/L",
+    "reference_range": {
+      "low": 0.0,
+      "high": 10.0
+    }
+  }
+]
